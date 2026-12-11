@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/Query.sql" value="3186c006-294f-4091-8b76-95b0ad143628" />
+    <file url="file://$PROJECT_DIR$/datos.sql" value="3186c006-294f-4091-8b76-95b0ad143628" />
+    <file url="file://$PROJECT_DIR$/sql/prepararMySQL.sql" value="66d88f04-beb5-4940-8203-3752b476e0e5" />
+    <file url="file://$PROJECT_DIR$/sql/sqlite/01-esquema.sql" value="3186c006-294f-4091-8b76-95b0ad143628" />
+    <file url="file://$PROJECT_DIR$/src/main/java/es/iesluisbraille/accesodatos/jardin/bloque03/main.java" value="3186c006-294f-4091-8b76-95b0ad143628" />
+  </component>
+</project>
